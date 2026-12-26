@@ -1,5 +1,5 @@
 baseURL = 'https://willfurnell.com/'
-languageCode = 'en-gb'
+locale = 'en-gb'
 title = 'Will Furnell'
 theme = ["github.com/gohugo-ananke/ananke/v2"]
 enableRobotsTXT = true
@@ -20,11 +20,6 @@ enableRobotsTXT = true
   identifier = 'projects'
   name = 'Projects & Blog'
   url = '/blog'
-
-[[menu.main]]
-  identifier = 'photography'
-  name = 'Photography'
-  url = 'https://wills.photography'
 
 [ananke.social.follow]
 networks = [
